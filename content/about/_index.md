@@ -15,6 +15,7 @@ twitterに居たりmisskeyに居たりbskyに居たりmixi2でコーヒー垂れ
 - Twitter:[@Jyaga_bee](https://x.com/Jyaga_bee)
 - Misskey:[Jyagabee@mk.tenpest-moon.uk](https://mk.tenpest-moon.uk/@Jyagabee)
 - bluesky:[jyagabee.bsky.social](https://bsky.app/profile/jyagabee.bsky.social) 
+- motrix: [@jyagabee:matrix.tenpest-moon.uk](https://matrix.to/#/@jyagabee:matrix.tenpest-moon.uk)
 
 # 作ったもの
 
